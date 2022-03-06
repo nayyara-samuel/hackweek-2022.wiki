@@ -26,7 +26,7 @@ RBAC makes it easier to manage user permissions by creating templates for permis
 Permissions -> Roles -> User
 ```
 
-### RBAC with JWT Tokens 
+### RBAC & JWT
 
 It is possible to store roles in JWT token but that defeats the statelessness of the JWT. Instead JWTs should store user permissions even if the authorization server uses RBAC. 
 
