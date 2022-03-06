@@ -1,3 +1,26 @@
+## Authorization Server
+The Authorization Server (AS) is in charge of creating and approving the authorization and the authentication of users and clients. Authorization Servers are usually used in OAuth workflows.
+
+### Authentication 
+Authentication is the process of verifying that a user or client is actually who they say they are. Authentication requires presenting a secret such as a password which only the user/client has possession of. 
+
+The authorization server authenticates users/clients and generates a signed token such as a JWT with the identity of the user/client. This allows a dependent service to trust the token - dependent services never participate in authentication itself. 
+
+### Authorization 
+Authorization is the process of verifying what users and clients have access to. Authorization information is stored in the authorization server in the form of permissions and included in a JWT, but it has no meaning to the authorizations server.
+
+Authorization instead happens in dependent services as most authorization decisions fall under business logic decisions. For example, an API that manages tags might look for a permission: `tag-read` or `tag-write` to decided if a user should be allowed to perform certain CRUD operations against it. 
+
+**Authorization Server Responsibility**
+```
+User Identity + N-factor Proof of Identity ->  Authorization Server -> JWT (Identity + Permissions)
+```
+
+**Business Service  Responsibility**
+```
+JWT (Identity + Permissions) -> Verify -> Permissions Enforcement
+```
+
 ## JWT 
 JSON Web Token (JWT) is a short-lived token that contains user identity and authorization information. JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. 
 
