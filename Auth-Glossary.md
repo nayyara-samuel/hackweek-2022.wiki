@@ -1,7 +1,8 @@
 ## RBAC
 Role-Based Access Control (RBAC) is an approach to restricting system access to authorized users by assign them roles. The counterpart to this is assigning users individual permissions. 
 
-Why?
+### Why?
+
 Individual permission assignment on users can become unwieldy as the number of possible permutations of permissions can be arbitrary. 
 
 ```
