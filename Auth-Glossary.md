@@ -5,9 +5,9 @@ JWTs are vended by the authorization server and signed using the server's JWKS (
 
 ### Why?
 
-* Stateless: JWTs can be used as self-contained stateless token i.e a JWT contains information that can be used by a dependent service without any additional lookups needed. Compare this to an opaque token which does not encode information. 
+* **Stateless**: JWTs can be used as self-contained stateless token i.e a JWT contains information that can be used by a dependent service without any additional lookups needed. Compare this to an opaque token which does not encode information. 
 
-* Secure: JWTs can be trusted by verifying the signature - any JWTs that are not signed correctly should never be trusted.
+* **Secure**: JWTs can be trusted by verifying the signature - any JWTs that are not signed correctly should never be trusted.
 
 ## RBAC
 Role-Based Access Control (RBAC) is an approach to restricting system access to authorized users by assign them roles. The counterpart to this is assigning users individual permissions. 
