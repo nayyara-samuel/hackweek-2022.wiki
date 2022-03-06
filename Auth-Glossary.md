@@ -1,3 +1,14 @@
+## JWT 
+JSON Web Token (JWT) is a short-lived token that contains user identity and authorization information. JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. 
+
+JWTs are vended by the authorization server and signed using the server's JWKS (JSON Web Key Set).
+
+### Why?
+
+* Stateless: JWTs can be used as self-contained stateless token i.e a JWT contains information that can be used by a dependent service without any additional lookups needed. Compare this to an opaque token which does not encode information. 
+
+* Secure: JWTs can be trusted by verifying the signature - any JWTs that are not signed correctly should never be trusted.
+
 ## RBAC
 Role-Based Access Control (RBAC) is an approach to restricting system access to authorized users by assign them roles. The counterpart to this is assigning users individual permissions. 
 
