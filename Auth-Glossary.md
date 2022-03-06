@@ -18,7 +18,7 @@ User Identity + N-factor Proof of Identity ->  Authorization Server -> JWT (Iden
 
 **Business Service  Responsibility**
 ```
-JWT (Identity + Permissions) -> Verify -> Permissions Enforcement
+JWT (Identity + Permissions) -> Verify JWT -> Permissions Enforcement
 ```
 
 ## JWT 
