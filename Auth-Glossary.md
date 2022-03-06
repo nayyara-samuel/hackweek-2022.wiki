@@ -66,32 +66,4 @@ It is possible to store roles in JWT token but that defeats the statelessness of
 ```
 
 </td></tr>
-<tr><td>
-
-The cache and logger parameters must always be provided, even if the user
-wants to use the default.
-
-```go
-db.Open(addr, db.DefaultCache, zap.NewNop())
-db.Open(addr, db.DefaultCache, log)
-db.Open(addr, false /* cache */, zap.NewNop())
-db.Open(addr, false /* cache */, log)
-```
-
-</td><td>
-
-Options are provided only if needed.
-
-```go
-db.Open(addr)
-db.Open(addr, db.WithLogger(log))
-db.Open(addr, db.WithCache(false))
-db.Open(
-  addr,
-  db.WithCache(false),
-  db.WithLogger(log),
-)
-```
-
-</td></tr>
 </tbody></table>
